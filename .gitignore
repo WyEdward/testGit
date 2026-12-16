@@ -10,3 +10,9 @@ gen
 target
 .flattened-pom.xml
 *.jar
+
+# macOS Finder metadata
+.DS_Store
+
+# Local AI development guidelines (reference only, not versioned)
+/docs/AI开发规范/
